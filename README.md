@@ -1,10 +1,15 @@
-# Zoidberg — OpenClaw Plugin Suite
+# Zoidberg 🦞 — The OpenClaw Plugin Suite for Reliable AI Agents
 
-**Five plugins, one loop.** Named after Dr. John A. Zoidberg, the lobster from Futurama who keeps the crew alive despite having no idea what he's doing. This is the cleanup crew for your OpenClaw rig — turn a chatty, forgetful, drifting agent into something you can leave running.
+**Five plugins, one loop.** Zoidberg turns an amnesiac, drifting, looping AI agent into something you can leave running. MasterPrompt sets the rules every turn. Sergeant enforces them mid-run with four verdict tiers. Smartass suggests cleanup without ever acting. Compaction Elite preserves what survives summarization. tool_call_prompt gives models a reliable way to call tools.
 
-> This repo is the umbrella index. Each plugin lives in its own GitHub repo so you can install, version, and upgrade them independently.
+Built for AI engineers running autonomous agents in production or long sessions. Built for teams who want one consistent agent operating system. Built for anyone who has watched an agent forget the task, drift off the ask, loop on a failed command, or summarize away the decisions that mattered.
+
+If you work with OpenClaw, LLM agents, agent orchestration, prompt engineering, agent memory, agent oversight, workflow automation, or autonomous LLM workflows, this suite is the cleanup crew for your rig. It is self-contained, copyable, and never hardcodes credentials.
+
+**Part of the Zoidberg ecosystem.** Each plugin lives in its own GitHub repo so you can install, version, and upgrade them independently.
 
 ---
+
 
 ## The five plugins
 
@@ -166,3 +171,38 @@ Each plugin repo is independent. Version numbers live in each `package.json` (cu
 - `compaction_elite` reads conversation data and sends it to the configured subagent model — keep your model policy aligned with what you send.
 - `sergeant` forks a review on the session's own model; it does not send anything elsewhere.
 - `master_prompt` and `tool_call_prompt` are pure text. No network calls.
+
+---
+
+## Keywords
+
+Zoidberg
+OpenClaw
+OpenClaw plugins
+AI agents
+LLM agents
+LLM
+AI
+agent orchestration
+agent memory
+agent oversight
+prompt engineering
+workflow automation
+automation
+autonomous agents
+agent toolkit
+AI tools
+developer tools
+TypeScript
+Node.js
+open source
+self-hosted
+plugin suite
+LLM workflow
+natural language processing
+NLP
+compaction
+summarization
+cleanup crew
+OpenClaw plugin
+plugin ecosystem
