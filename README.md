@@ -102,7 +102,16 @@ Out of the box, an agent turn is basically:
 
 ### The umbrella approach (recommended)
 
-Each plugin is a standalone repo. Clone and link each one:
+Each plugin is a standalone repo and is wired into this repo as a git submodule.
+
+```bash
+git clone --recurse-submodules https://github.com/software-vlad/openclaw_plugins.git
+cd openclaw_plugins
+# already cloned a copy without submodules?
+git submodule update --init --recursive
+```
+
+Then link each plugin:
 
 ```bash
 # compaction_elite — summarization engine

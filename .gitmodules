@@ -1,0 +1,15 @@
+[submodule "compaction_elite"]
+	path = compaction_elite
+	url = https://github.com/software-vlad/compaction_elite.git
+[submodule "master_prompt"]
+	path = master_prompt
+	url = https://github.com/software-vlad/master_prompt.git
+[submodule "sergeant"]
+	path = sergeant
+	url = https://github.com/software-vlad/sergeant.git
+[submodule "smartass"]
+	path = smartass
+	url = https://github.com/software-vlad/smartass.git
+[submodule "tool_call_prompt"]
+	path = tool_call_prompt
+	url = https://github.com/software-vlad/tool_call_prompt.git
